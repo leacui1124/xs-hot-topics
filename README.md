@@ -34,8 +34,11 @@
 ---
 
 ## 安装
+### 方式 1：下载到AI代理（Open Claw/Claude Code）（推荐）
+阅读 https://github.com/leacui1124/xs-hot-topics 并安装 xs-hot-topics
 
-### 方式 1：git clone（推荐）
+
+### 方式 2：git clone（推荐）
 
 ```bash
 git clone https://github.com/leacui1124/xs-hot-topics.git
@@ -43,7 +46,7 @@ mkdir -p ~/.workbuddy/skills
 cp -r xs-hot-topics ~/.workbuddy/skills/xs-hot-topics
 ```
 
-### 方式 2：下载 ZIP
+### 方式 3：下载 ZIP
 
 1. 打开 https://github.com/leacui1124/xs-hot-topics ，点击 **Code → Download ZIP**
 2. 解压得到 `xs-hot-topics` 文件夹
